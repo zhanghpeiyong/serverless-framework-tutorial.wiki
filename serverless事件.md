@@ -15,10 +15,12 @@ functions:
           path: /hello #路由地址
           method: get #请求方式
 ```
-修改保存后，执行serverless deploy部署到aws，部署完成后，在命令行会显示随机生成的http接口地址，即endpoints的值，复制该值，在浏览器打开，可以看到接口返回的结果。
+修改保存后，执行```serverless deploy```部署到aws，部署完成后，在命令行会显示随机生成的http接口地址，即endpoints的值，复制该值，在浏览器打开，可以看到接口返回的结果。
 
 - 上面部署后生成的是随机域名，如果想自定义域名，改如何实现？
 
 - 下载安装域名管理插件serverless-domain-manager
-```npm install serverless-domain-manager --save-dev```
+```
+npm install serverless-domain-manager --save-dev
+```
 
