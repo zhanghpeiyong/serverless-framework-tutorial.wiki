@@ -24,3 +24,18 @@ functions:
 npm install serverless-domain-manager --save-dev
 ```
 
+- 修改serverless.yml
+```
+plugins:
+  - serverless-domain-manager
+
+custom:
+  customDomain:
+    domainName: <registered_domain_name> #你的域名，例如demo.com
+    basePath: ''
+    stage: ${self:provider.stage}
+    createRoute53Record: true
+```
+
+修改保存后，再次```sls deploy```，部署完成后，命令行会显示域名信息，Domain Name字段即是你设置的域名，例如：https://demo.com/hello
+
