@@ -37,5 +37,6 @@ custom:
     createRoute53Record: true
 ```
 
-修改保存后，再次```sls deploy```，部署完成后，命令行会显示域名信息，Domain Name字段即是你设置的域名，例如：https://demo.com/hello
+修改保存后，再次```sls deploy```，部署完成后，命令行会显示域名信息，Domain Name字段即是你设置的域名。
+例如：https://demo.com/hello
 
