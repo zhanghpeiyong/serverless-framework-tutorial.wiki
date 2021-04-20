@@ -14,6 +14,7 @@ functions:
       - httpApi:
           path: /hello #路由地址
           method: get #请求方式
+          cors: true #设置允许跨域
 ```
 修改保存后，执行```serverless deploy```部署到aws，部署完成后，在命令行会显示随机生成的http接口地址，即endpoints的值，复制该值，在浏览器打开，可以看到接口返回的结果。
 
